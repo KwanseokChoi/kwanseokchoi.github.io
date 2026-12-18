@@ -39,19 +39,20 @@ section {
 
 .header-image {
   flex-shrink: 0;
-  padding: 0 2em;
+  padding: 0 3em 0 2em;
   margin-top: auto;
 }
 
 .header-image img {
   width: 165px;
-  height: 176px;
+  aspect-ratio: 4/5;
+  object-fit: cover;
   padding: 0;
   margin: 0;
 }
 
 .header-content {
-  margin: 0 auto;
+  margin: 0;
 }
 
 .header-block {
